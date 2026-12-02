@@ -9,7 +9,7 @@ Scope: only https://github.com/maxfona20/portfolio-4.7 and its existing Netlify 
 - Figures have descriptive alternative text and captions. Diagrams are labeled as conceptual documentation.
 - Form controls have explicit labels, native validation, autocomplete where appropriate, and required-field guidance.
 - Native keyboard tests verified the skip link, section navigation, theme toggle, and search reset.
-- Published PageSpeed results will be recorded after deployment below.
+- Published PageSpeed results are recorded below, with report links and screenshots.
 
 ## Responsive design
 
@@ -47,3 +47,22 @@ Scope: only https://github.com/maxfona20/portfolio-4.7 and its existing Netlify 
 ## Submission
 
 The author still needs to submit the live URL and repository link in D2L before the course deadline. This workflow does not submit the assignment or verify the deadline.
+
+## Published PageSpeed results
+
+Checked December 2, 2026 after publishing commit 8099ed6. Lighthouse 13.6.0 reported 100 in every scored category for the homepage and both case studies, on mobile and desktop. Automated scores can vary and do not replace manual testing.
+
+| Page | Profile | Performance | Accessibility | Best Practices | SEO | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| home | mobile | 100 | 100 | 100 | 100 | [PageSpeed](https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app/t21mq1h5uw2hw311fj94sm?form_factor=mobile) |
+| secure-document-service | mobile | 100 | 100 | 100 | 100 | [PageSpeed](https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app-secure-document-service-html/0ma31a2hvddltk2xre5i4n?form_factor=mobile) |
+| manoo | mobile | 100 | 100 | 100 | 100 | [PageSpeed](https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app-manoo-html/qm4yyuzhrhf9aw4pdyz5iy?form_factor=mobile) |
+| home | desktop | 100 | 100 | 100 | 100 | [PageSpeed](https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app/t21mq1h5uw2hw311fj94sm?form_factor=desktop) |
+| secure-document-service | desktop | 100 | 100 | 100 | 100 | [PageSpeed](https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app-secure-document-service-html/0ma31a2hvddltk2xre5i4n?form_factor=desktop) |
+| manoo | desktop | 100 | 100 | 100 | 100 | [PageSpeed](https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app-manoo-html/qm4yyuzhrhf9aw4pdyz5iy?form_factor=desktop) |
+
+Screenshots and the visible-score summary are saved in evidence/final/. All five published HTML responses also pass W3C validation without errors or warnings; see validation/published-*.json.
+
+### Submission readiness
+
+The technical, content, deployment, and attribution requirements have been addressed within this portfolio repository. Final grading of professionalism and above-and-beyond work belongs to the instructor. Timely submission still requires the author to submit the live URL and repository link through D2L.

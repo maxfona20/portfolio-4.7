@@ -77,3 +77,8 @@ Added a native button for dark/light mode with the stable accessible name “Dar
 Project search uses Fuse.js 7.1.0 with a visible label and help text, live result count, empty state, and keyboard-operable Clear search control. Escape resets search and returns focus to its input. Hidden project cards use the native `hidden` attribute and are removed from the reading and tab order. Exact text matches are preferred; approximate matches support misspellings when no exact match exists.
 
 Verified in the local browser: dark/light switching, stored choice after reload, an unchanged search after switching theme, “React” matching only Manoo, “Flsk” finding the Flask project, empty results, and Escape restoring all three cards. No browser console warnings or errors were reported. The PageSpeed screenshots above document the November 4 audit; they are not a new score claim for this update.
+
+
+## Final portfolio update on December 2 2026
+
+The final homepage and both new case-study pages scored 100 in Performance, Accessibility, Best Practices, and SEO on mobile and desktop. All five published HTML pages pass W3C validation without errors or warnings. See [FINAL-CHECKLIST.md](FINAL-CHECKLIST.md) for current results and report links. Historical screenshots above retain their original audit dates. The final site includes keyboard focus, accessible forms, a reduced-motion rule, four responsive breakpoints, and persistent theme and project-search features. No form message was sent during testing.

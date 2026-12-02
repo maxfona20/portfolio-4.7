@@ -66,3 +66,10 @@ Screenshots and the visible-score summary are saved in evidence/final/. All five
 ### Submission readiness
 
 The technical, content, deployment, and attribution requirements have been addressed within this portfolio repository. Final grading of professionalism and above-and-beyond work belongs to the instructor. Timely submission still requires the author to submit the live URL and repository link through D2L.
+
+## Border and shape refinement — December 2, 2026
+
+- Removed rounded card outlines, pill-shaped technology tags, and rounded SVG panels.
+- Project entries and search use open layouts and simple divider lines; controls use square corners.
+- Input boundaries, keyboard focus outlines, and meaningful diagram boundaries remain visible.
+- Earlier PageSpeed reports above document the preceding version; this visual refinement does not claim a fresh audit score.

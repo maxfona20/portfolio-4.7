@@ -73,3 +73,20 @@ The technical, content, deployment, and attribution requirements have been addre
 - Project entries and search use open layouts and simple divider lines; controls use square corners.
 - Input boundaries, keyboard focus outlines, and meaningful diagram boundaries remain visible.
 - Earlier PageSpeed reports above document the preceding version; this visual refinement does not claim a fresh audit score.
+
+## Submission recheck — December 4, 2026
+
+Reviewed the published site at source commit a0122fe against the final-project rubric.
+
+- Fresh PageSpeed homepage audit: 100 Performance, 100 Accessibility, 100 Best Practices, and 100 SEO on both mobile and desktop. Report: https://pagespeed.web.dev/analysis/https-portfolio-lab-fona-netlify-app/7dvjv6au98dneh7f9nprah?form_factor=mobile . Screenshots: evidence/final/dec4-home-mobile-audit.jpg and dec4-home-desktop-audit.jpg. Earlier case-study audits above remain dated December 2.
+- All five current published HTML pages pass W3C Nu validation with zero errors and zero warnings. Raw responses: validation/dec4-*.json.
+- All source internal links and fragment targets resolve. Published home, both case studies, credits, and confirmation routes return HTTP 200. Published CSS matches the committed source.
+- Native keyboard skip-link activation moves focus to main-content. Search for React finds one project; Clear restores both projects. Theme changes preserve the query and persist after reload. Both JavaScript files pass syntax checking.
+- Four mobile-first CSS breakpoints remain present. The December 2 responsive evidence is retained. This review's viewport override did not change the reported browser width, so no new narrow-viewport test is claimed; the current desktop view was checked at 1280 pixels.
+- Both detailed case studies retain process sections and original conceptual figures. Figures load successfully. Copy was reviewed; no spelling or grammar issue was identified. Project accuracy and personal qualifications remain the author's responsibility.
+- Attribution remains public through the footer credits link and AI-USE.md. Third-party library licensing is retained. README is concise and contains setup and deployment instructions.
+- Anti-slop review: no gradients, decorative shadows, animated ornaments, pill tags, or rounded card borders. Square controls, open project layouts, restrained shared colors, and project-specific descriptions give the site a consistent direction. This is design evidence, not a guarantee of an instructor's subjective assessment.
+- Contact form markup is present, but server-side receipt and email delivery were not tested. The direct email link remains available.
+- The repository is published to its existing custom Netlify subdomain. No unrelated project has been changed.
+
+The stated build requirements are represented. Remaining external steps: author review of personal/project claims and timely D2L submission. Above-and-beyond grading cannot be guaranteed.

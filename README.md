@@ -4,9 +4,6 @@ Portfolio for a Michigan State Computer Science student focused on cybersecurity
 
 Live site: https://portfolio-lab-fona.netlify.app/
 
-## Run locally
-
-Open index.html, or run python3 -m http.server 8000 and visit http://localhost:8000. No build step or installation is required.
 
 ## Contents
 

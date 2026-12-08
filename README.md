@@ -1,24 +1,29 @@
 # Max Fona Portfolio
 
-Portfolio for a Michigan State Computer Science student focused on cybersecurity and web development.
+Computer Science, cybersecurity, and web development portfolio with two project case studies.
 
 Live site: https://portfolio-lab-fona.netlify.app/
 
+## Run locally
 
-## Contents
+Run `python3 -m http.server 8000` and open http://localhost:8000. No installation or build step is needed.
 
-- index.html: introduction, selected work, about, project search, and contact form.
-- secure-document-service.html and manoo.html: project case studies and process figures.
-- styles.css: shared light/dark palette and mobile-first breakpoints at 480, 768, 1024, and 1280 pixels.
-- theme.js: persistent, keyboard-operable color-mode toggle.
-- interactions.js: project search using the locally hosted Fuse.js library.
-- credits.html and AI-USE.md: content sources, image credits, and AI disclosure.
-- validation/ and evidence/: validation results and audit evidence.
+## Project files
+
+- `index.html`: home, about, project search, and contact.
+- `secure-document-service.html` and `manoo.html`: case studies.
+- `thank-you.html`: contact form confirmation.
+- `styles.css`, `theme.js`, and `interactions.js`: responsive styling, saved dark/light mode, and search.
+- `assets/`: the two case-study diagrams and favicon used by the site.
+- `vendor/`: Fuse.js 7.1.0 and its required license.
+- `netlify.toml`: deployment settings and response headers.
 
 ## Deployment
 
-The main branch is connected to Netlify. Publish the repository root with no build command. The contact form uses Netlify Forms and requires form detection to be enabled on the deployed site.
+Netlify publishes the repository root from `main`, with no build command. Contact submissions require Netlify Forms detection to be enabled.
 
-## Checks
+## Credits
 
-See FINAL-CHECKLIST.md for the final validation record and remaining submission step. Older PageSpeed screenshots in evidence/ are dated historical checks, not current score claims.
+[OpenAI Codex](https://openai.com/codex/) and [ChatGPT](https://chatgpt.com/) assisted with code, copy editing, original SVG diagrams, documentation, and validation. Case studies use existing portfolio notes; conceptual diagrams and planned improvements are labeled. AI did not conduct interviews or verify private project code.
+
+The two diagrams and favicon were created for this portfolio with AI assistance. No third-party photography is displayed. Search uses [Fuse.js 7.1.0](https://github.com/krisk/Fuse/tree/v7.1.0), distributed under Apache 2.0; its license is retained in `vendor/FUSE-LICENSE.txt`.

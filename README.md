@@ -4,10 +4,6 @@ Computer Science, cybersecurity, and web development portfolio with two project 
 
 Live site: https://portfolio-lab-fona.netlify.app/
 
-## Run locally
-
-Run `python3 -m http.server 8000` and open http://localhost:8000. No installation or build step is needed.
-
 ## Project files
 
 - `index.html`: home, about, project search, and contact.
@@ -24,6 +20,6 @@ Netlify publishes the repository root from `main`, with no build command. Contac
 
 ## Credits
 
-[OpenAI Codex](https://openai.com/codex/) and [ChatGPT](https://chatgpt.com/) assisted with code, copy editing, original SVG diagrams, documentation, and validation. Case studies use existing portfolio notes; conceptual diagrams and planned improvements are labeled. AI did not conduct interviews or verify private project code.
+[OpenAI Codex](https://openai.com/codex/) and [ChatGPT](https://chatgpt.com/) assisted with code, copy editing, original SVG diagrams, documentation, and validation.
 
-The two diagrams and favicon were created for this portfolio with AI assistance. No third-party photography is displayed. Search uses [Fuse.js 7.1.0](https://github.com/krisk/Fuse/tree/v7.1.0), distributed under Apache 2.0; its license is retained in `vendor/FUSE-LICENSE.txt`.
+No third-party photography is displayed. Search uses [Fuse.js 7.1.0](https://github.com/krisk/Fuse/tree/v7.1.0), distributed under Apache 2.0; its license is retained in `vendor/FUSE-LICENSE.txt`.
